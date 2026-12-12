@@ -52,7 +52,9 @@ I'm always looking for opportunities to learn, improve my skills, and take on ne
 
 A collection of projects I've worked on through personal exploration, academic work, and collaboration.
 
-🏫 **NEU Room Usage Log**
+🏫 **NEU Room Usage Log** 
+
+Repo link: [NEU Room Usage Log](https://github.com/ZyCallado/neu-room-log)
 
 A specialized Progressive Web Application developed for New Era University to streamline classroom utilization tracking.
 - QR code-based classroom check-in for professors.
@@ -63,6 +65,8 @@ A specialized Progressive Web Application developed for New Era University to st
 **Tech Stack:** Next.js 15, TypeScript, Tailwind CSS, Shadcn UI, Firebase, Genkit, Gemini
 
 📚 **CICS Flow**
+
+Repo link: [CICS Flow](https://github.com/ZyCallado/cics-flow)
 
 A document management system designed for the College of Information and Computing Studies (CICS), providing students with an organized platform for accessing academic resources.
 - Academic resource browsing with advanced filtering.
@@ -91,6 +95,17 @@ A document management system designed for the College of Information and Computi
 - Improving my problem-solving and debugging skills.
 - Learning better software architecture and development practices.
 - Building meaningful projects and gaining real-world experience.
+
+---
+
+### 🔨 Currently Working On
+
+- 📂 **LWUA Internship** — Developing a private project as part of my internship, gaining hands-on experience in real-world software development.
+- 💻 **Personal Projects** — Exploring new technologies and building applications to strengthen my development skills and expand my portfolio.
+- 📚 **Continuous Learning** — Enhancing my programming knowledge, exploring different frameworks, and applying software development best practices.
+- 🗺️ **Roadmap.sh** — Currently working through the HTML roadmap to strengthen my foundational web development skills.
+
+[![roadmap.sh](https://roadmap.sh/card/tall/69ba3c3f33a0ad7a57485035?variant=dark&roadmaps=%2Chtml)](https://roadmap.sh)
 
 ---
 
