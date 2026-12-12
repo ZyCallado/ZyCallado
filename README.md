@@ -6,7 +6,7 @@
 
 <h1 align="center">Hey there, I'm Zy! 👋\</h1>
 
-<h3 align="center">Aspiring Software Developer| Computer Science Student</h3>
+<h3 align="center">Aspiring Software Developer | Computer Science Student</h3>
 
 ![https://img.shields.io/badge/Status-Always%20Learning-00BFA6?style=for-the-badge](https://img.shields.io/badge/Status-Always%20Learning-00BFA6?style=for-the-badge)
 
