@@ -114,6 +114,7 @@ A document management system designed for the College of Information and Computi
 I'm always open to learning from others, sharing ideas, and collaborating on interesting projects.
 
 [LinkedIn Profile](https://linkedin.com/in/zycallado)
+
 [freeCodeCamp Profile](https://www.freecodecamp.org/zycallado)
 
 <p align="center">   <i>"Always learning. Always building. Always improving."</i> </p>
