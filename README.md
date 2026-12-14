@@ -101,8 +101,8 @@ A document management system designed for the College of Information and Computi
 ### 🔨 Currently Working On
 
 - 📂 **LWUA Internship** — Developing a private project as part of my internship, gaining hands-on experience in real-world software development.
-- 💻 **Personal Projects** — Exploring new technologies and building applications to strengthen my development skills and expand my portfolio.
 - 📚 **Continuous Learning** — Enhancing my programming knowledge, exploring different frameworks, and applying software development best practices.
+- 💻 **freeCodeCamp** — Practicing web development through interactive coding challenges and hands-on projects while strengthening my HTML, CSS, and programming fundamentals.
 - 🗺️ **Roadmap.sh** — Currently working through the HTML roadmap to strengthen my foundational web development skills.
 
 [![roadmap.sh](https://roadmap.sh/card/tall/69ba3c3f33a0ad7a57485035?variant=dark&roadmaps=%2Chtml)](https://roadmap.sh)
@@ -113,6 +113,7 @@ A document management system designed for the College of Information and Computi
 
 I'm always open to learning from others, sharing ideas, and collaborating on interesting projects.
 
-[LinkedIn](https://linkedin.com/in/zycallado)
+[LinkedIn Profile](https://linkedin.com/in/zycallado)
+[freeCodeCamp Profile](https://www.freecodecamp.org/zycallado)
 
 <p align="center">   <i>"Always learning. Always building. Always improving."</i> </p>
