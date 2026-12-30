@@ -100,7 +100,6 @@ A document management system designed for the College of Information and Computi
 
 ### 🔨 Currently Working On
 
-- 📂 **LWUA Internship** — Developing a private project as part of my internship, gaining hands-on experience in real-world software development.
 - 📚 **Continuous Learning** — Enhancing my programming knowledge, exploring different frameworks, and applying software development best practices.
 - 💻 **freeCodeCamp** — Practicing web development through interactive coding challenges and hands-on projects while strengthening my HTML, CSS, and programming fundamentals.
 - 🗺️ **Roadmap.sh** — Currently working through the HTML roadmap to strengthen my foundational web development skills.
