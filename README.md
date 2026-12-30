@@ -1,9 +1,3 @@
-<!-- Profile Banner -->
-
-<!-- <p align="center">
-  <img src="github-profile-wallpaper.png" width="100%" alt="ZyCallado Developer Banner"/>
-</p> -->
-
 <h1 align="center">Hey there, I'm Zy! 👋\</h1>
 
 <h3 align="center">Aspiring Software Developer | Computer Science Student</h3>
@@ -79,12 +73,6 @@ A document management system designed for the College of Information and Computi
 ---
 
 ### 📈 GitHub Overview
-
-![https://github-readme-stats.vercel.app/api?username=ZyCallado&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ZyCallado\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github) 
-
-![https://github-readme-stats.vercel.app/api/top-langs/?username=ZyCallado&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=ZyCallado\&layout=compact\&hide_border=true\&theme=transparent)
-
-![https://github-readme-streak-stats.herokuapp.com/?user=ZyCallado&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=ZyCallado\&hide_border=true\&theme=transparent)
 
 ---
 
